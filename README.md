@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="logo/G.jpg" alt="G OS" width="420">
+  <img src="logo/G.jpg" alt="G Desktop" width="420">
 </p>
 
-<h1 align="center">G OS</h1>
+<h1 align="center">G Desktop</h1>
 
 <p align="center">
-  <b>Un entorno de escritorio moderno para Linux</b><br>
-  Tiling dinámico, estética premium y estabilidad rock-solid — construido desde cero en <b>Rust</b> sobre <b>Wayland</b>.
+  <b>Un gestor de ventanas tiling moderno para Linux</b><br>
+  Dinamismo estilo Hyprland, estética premium y estabilidad rock-solid — construido desde cero en <b>Rust</b> sobre <b>Wayland</b>.
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@
 
 > **"Fácil para el usuario y para el desarrollador. Que se siente y lo tenga automatizado, que funcione y sea sencillo."**
 
-G OS nace para resolver la fragilidad del ecosistema actual: dotfiles que se rompen, problemas de foco en XWayland, y una curva de aprendizaje que aleja al usuario final. La idea es combinar lo mejor de cada mundo:
+G Desktop nace para resolver la fragilidad del ecosistema actual: dotfiles que se rompen, problemas de foco en XWayland, y una curva de aprendizaje que aleja al usuario final. La idea es combinar lo mejor de cada mundo:
 
 - **El dinamismo visual y el tiling de Hyprland** — layouts Dwindle y Master-Stack, workspaces numerados, operación 100% por teclado.
 - **La robustez e integración de KDE Plasma** — ajustes desde una GUI, sin tocar archivos de texto.
