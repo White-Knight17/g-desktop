@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/White-Knight17/g-desktop/releases"><img src="https://img.shields.io/github/v/release/White-Knight17/g-desktop?style=for-the-badge&label=Release&color=000000" alt="Release"></a>
   <a href="https://www.rust-lang.org/"><img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust"></a>
   <a href="https://wayland.app/"><img src="https://img.shields.io/badge/Wayland-000000?style=for-the-badge&logo=wayland&logoColor=white" alt="Wayland"></a>
   <a href="https://github.com/Smithay/smithay"><img src="https://img.shields.io/badge/Smithay-000000?style=for-the-badge&logo=smithy&logoColor=white" alt="Smithay"></a>
